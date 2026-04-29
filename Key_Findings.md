@@ -1,4 +1,4 @@
-# 🔑 03_Key-Findings — Major Insights From the Market Research
+# 🔑 Key-Findings — Major Insights From the Market Research
 
 This document summarises the most important insights uncovered during the market research phase of **The Edencore Project**.  
 These findings define the opportunity space where Edencore can deliver value that no existing smart‑home ecosystem currently provides.
