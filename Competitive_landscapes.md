@@ -1,4 +1,4 @@
-# 🌍 04_Competitive-Landscape — Smart‑Home Ecosystem Analysis (2025–2026)
+# 🌍 Competitive-Landscape — Smart‑Home Ecosystem Analysis (2025–2026)
 
 This document maps the major players in the smart‑home ecosystem and identifies the gaps they leave open — the exact gaps Edencore is designed to fill.
 
