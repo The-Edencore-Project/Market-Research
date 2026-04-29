@@ -1,4 +1,4 @@
-# 01_Overview — Smart‑Home Market Overview (2025–2026)
+# Overview — Smart‑Home Market Overview (2025–2026)
 
 ## 1. Global Market Size
 The smart‑home market has moved beyond early adoption and is now a mainstream global category.
